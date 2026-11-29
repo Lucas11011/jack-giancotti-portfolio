@@ -32,7 +32,7 @@ const VideoProjects = () => {
                     </p>
                 </div>
             </div>
-            <Link to="/AllWork" className="see-all" onClick={handleLinkClick}>See all videos →</Link>
+            <Link to="/allwork" className="see-all" onClick={handleLinkClick}>See all videos →</Link>
         </section>
     );
 };

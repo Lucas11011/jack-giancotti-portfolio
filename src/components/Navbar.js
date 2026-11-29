@@ -71,7 +71,7 @@ const Navbar = () => {
                 </div>
                 <div className="sidebar-links">
                     <Link to="/" onClick={closeMenu}>Home Page</Link>
-                    <Link to="/AllWork" className="see-all" onClick={closeMenu}>All My work</Link>
+                    <Link to="/allwork" className="see-all" onClick={closeMenu}>All My work</Link>
                     <a href="#footer" onClick={closeMenu}>Contact Me</a>
                 </div>
             </div>

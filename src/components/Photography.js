@@ -26,7 +26,7 @@ const Photography = () => {
                 </div>
             </div>
             <Link
-                to="/AllWork"
+                to="/allwork"
                 state={{ activeTab: 'photos' }}
                 className="see-all"
                 onClick={handleLinkClick}
